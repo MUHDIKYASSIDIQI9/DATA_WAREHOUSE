@@ -1,0 +1,17 @@
+atribut,format_tanggal,jumlah
+aktivitas_lms.waktu_event,ISO timestamp candidate,200356
+kelulusan.tanggal_lulus_raw,YYYY-MM-DD,347
+krs.tanggal_ambil_raw,Other format,5746
+krs.tanggal_ambil_raw,Slash date candidate,10266
+krs.tanggal_ambil_raw,YYYY-MM-DD,41013
+mahasiswa.tanggal_lahir_raw,Other format,192
+mahasiswa.tanggal_lahir_raw,Slash date candidate,337
+mahasiswa.tanggal_lahir_raw,YYYY-MM-DD,1436
+mahasiswa.tanggal_masuk_raw,Other format,190
+mahasiswa.tanggal_masuk_raw,Slash date candidate,346
+mahasiswa.tanggal_masuk_raw,YYYY-MM-DD,1429
+nilai.tanggal_input_raw,Other format,5864
+nilai.tanggal_input_raw,Slash date candidate,10233
+nilai.tanggal_input_raw,YYYY-MM-DD,40903
+semester.tanggal_mulai,YYYY-MM-DD,8
+semester.tanggal_selesai,YYYY-MM-DD,8

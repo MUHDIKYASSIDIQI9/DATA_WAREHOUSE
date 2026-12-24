@@ -1,0 +1,11 @@
+﻿Measure,Additive,Semi_Additive,Non_Additive,Reason
+enrollment_count,Yes,No,No,Unique enrollment count
+nilai_angka,No,No,Yes,Use valid score average
+valid_flag,Yes,No,No,Valid grade count
+failure_flag,Yes,No,No,Failed grade count
+event_count,Yes,No,No,Unique event count
+durasi_menit,Yes,No,No,Total recorded event minutes
+graduate_count,Yes,No,No,Unique graduate count
+masa_studi_bulan,Yes,No,No,Total person-months
+ipk_final,No,No,Yes,Use average GPA
+on_time_flag,Yes,No,No,On-time graduate count

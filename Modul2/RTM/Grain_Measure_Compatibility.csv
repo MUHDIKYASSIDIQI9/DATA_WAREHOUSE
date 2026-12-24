@@ -1,0 +1,15 @@
+﻿Fact,Measure,Compatible,Reason
+F-01,enrollment_count,Yes,Enrollment grain
+F-02,nilai_angka,Yes,Final grade grain
+F-02,valid_flag,Yes,Grade validity
+F-02,failure_flag,Yes,Grade failure
+F-03,event_count,Yes,Unique event grain
+F-03,durasi_menit,Yes,Event duration
+F-04,graduate_count,Yes,Graduation outcome
+F-04,masa_studi_bulan,Yes,Graduate study duration
+F-04,ipk_final,Yes,Final graduate GPA
+F-04,on_time_flag,Yes,Graduation status
+F-02,ipk_final,No,Different grain
+F-02,total_event_lms,Conditional,Aggregate LMS first
+F-03,nilai_angka,No,Repeated score risk
+F-01,nominal_pembayaran,No,Different transaction grain

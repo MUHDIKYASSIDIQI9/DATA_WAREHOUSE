@@ -1,0 +1,21 @@
+﻿Rule_ID,Target,Rule,Quality_Dimension,Severity,Treatment,Evidence
+DQ01,mahasiswa.nim,Not null or blank,Completeness,Critical,Quarantine,0 missing
+DQ02,nilai.nilai_angka,Missing score must be flagged,Completeness,High,Flag,20 missing
+DQ03,nilai.nilai_angka,Numeric score between 0 and 100,Validity,High,Quarantine measure,12 invalid
+DQ04,kelulusan.ipk_final,Numeric GPA between 0 and 4,Validity,High,Quarantine measure,0 invalid
+DQ05,mahasiswa.prodi_raw,Canonical label agrees with master,Consistency,High,Map,30 variants
+DQ06,nilai.status_lulus,Valid score agrees with threshold 60,Consistency,High,Flag mismatch,0 valid-score mismatch
+DQ07,mahasiswa.nim,One current source entity per NIM,Uniqueness,Critical,Deduplicate,15 excess
+DQ08,krs.grain,One enrollment per student course semester,Uniqueness,High,Deduplicate,25 excess
+DQ09,aktivitas_lms.lms_event_id,One event per event ID,Uniqueness,High,Deduplicate,30 excess
+DQ10,kelulusan.nim,One verified official outcome,Uniqueness,High,Deduplicate,2 excess
+DQ11,fact.nim,Must match student master,Referential Integrity,Critical,Investigate,0 unmatched
+DQ12,fact.kode_mk,Must match course master where applicable,Referential Integrity,Critical,Investigate,0 unmatched
+DQ13,fact.semester_id,Must match semester master where applicable,Referential Integrity,Critical,Investigate,0 unmatched
+DQ14,mahasiswa.kode_prodi_raw,Normalized code must match prodi master,Referential Integrity,High,Map or investigate,0 unmatched
+DQ15,fact.event_date,Must parse to valid calendar date,Validity,High,Flag or unknown date,Parsing pending
+DQ16,mahasiswa.kota_asal_raw,Missing value must be recorded,Completeness,Medium,Preserve NULL,30 missing
+DQ17,aktivitas_lms.durasi_menit,Numeric duration nonnegative,Validity,High,Quarantine measure,0 invalid
+DQ18,source.authoritative_value,Must agree with verified official source,Accuracy,High,Return to source owner,Not independently verified
+DQ19,kelulusan.masa_studi_bulan,Positive numeric duration,Validity,High,Quarantine measure,0 invalid
+DQ20,kelulusan.status_tepat_waktu,Must use verified canonical domain,Validity,High,Map or flag,Only Ya observed

@@ -1,0 +1,6 @@
+﻿AQ_ID,KPI_ID,KPI,Business_Process,Grain,Status
+AQ-01,KPI-01,Course Failure Rate,BP-02,G-02,Conditional
+AQ-02,KPI-02,Multiple Course Failure Rate,BP-01 + BP-02,G-01 + G-02,Conditional
+AQ-03,KPI-03,Mean Valid Course Score,BP-02,G-02,Conditional
+AQ-04,KPI-04,Mean Score by LMS Engagement Band,BP-02 + BP-03,G-02 + G-03,Conditional
+AQ-05,KPI-05,On-Time Graduation Rate Among Recorded Graduates,BP-04,G-04,Conditional

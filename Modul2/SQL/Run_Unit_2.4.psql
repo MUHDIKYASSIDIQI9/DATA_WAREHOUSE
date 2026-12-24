@@ -1,0 +1,18 @@
+\o Modul2/Bukti_Hasil_CSV/Unit_2.4_Revalidasi_Grain.csv
+\i Modul2/SQL/01_Unit_2.1_Validasi_Grain.sql
+\o
+\o Modul2/Bukti_Hasil_CSV/Unit_2.4_Measure_Profiling.csv
+\i Modul2/SQL/07_Unit_2.4_Measure_Profiling.sql
+\o
+\o Modul2/Bukti_Hasil_CSV/Unit_2.4_Derived_Measure.csv
+\i Modul2/SQL/08_Unit_2.4_Derived_Measure.sql
+\o
+\o Modul2/Bukti_Hasil_CSV/Unit_2.4_Graduation_Status.csv
+\i Modul2/SQL/09_Unit_2.4_Graduation_Status.sql
+\o
+\o Modul2/Bukti_Hasil_CSV/Unit_2.4_Degenerate_Dimension.csv
+\i Modul2/SQL/10_Unit_2.4_Degenerate_Dimension.sql
+\o
+\o Modul2/Bukti_Hasil_CSV/Unit_2.4_Dimension_Reference.csv
+\i Modul2/SQL/11_Unit_2.4_Dimension_Reference.sql
+\o

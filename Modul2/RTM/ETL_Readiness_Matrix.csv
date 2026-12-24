@@ -1,0 +1,15 @@
+﻿Component,Ready,Evidence,Remaining_Issue
+Business Process,Yes,Unit 2.1,Design only
+Grain,Yes,Unit 2.1 and 2.4,Deduplication implementation
+Star Schema,Yes,Unit 2.2 and 2.4,Physical implementation pending
+Dimension Specification,Yes,Unit 2.3,Historical source limitation
+Fact Specification,Yes,Unit 2.4,Physical implementation pending
+Measure Dictionary,Yes,Unit 2.4,Invalid score treatment
+Additivity,Yes,Unit 2.4,Aggregation tests during BUILD
+SCD Rules,Yes,Unit 2.5,Verified effective dates required
+Quality Rules,Yes,Unit 2.5,Implementation pending
+Canonical Mapping,Yes,Unit 2.5,Master code validated
+Integration Rules,Yes,Unit 2.5,Version lookup pending
+Transformation Rules,Conditional,Unit 2.5,Date parsing formats require verification
+Validation Rules,Yes,Unit 2.5,Target validation pending
+Traceability,Yes,Unit 2.1 to 2.5,Maintain AQ limitations

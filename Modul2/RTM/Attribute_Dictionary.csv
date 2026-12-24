@@ -1,0 +1,32 @@
+Dimension,Attribute,Type,Definition,Source,Transformation,Use
+Mahasiswa,mahasiswa_key,INTEGER,Kunci pengganti versi atau tanggal,Generated,Surrogate key,AQ-01–05
+Mahasiswa,nim,VARCHAR,Identitas bisnis mahasiswa,mahasiswa.nim,Trim dan deduplikasi,AQ-01–05
+Mahasiswa,jenis_kelamin,VARCHAR,Kategori jenis kelamin,mahasiswa.jk_raw,Canonical mapping Laki-laki/Perempuan,Pendukung / tidak wajib KPI
+Mahasiswa,angkatan,INTEGER,Tahun masuk/cohort,mahasiswa.angkatan,Validasi tahun,AQ-01–05
+Mahasiswa,kota_asal,VARCHAR,Kota asal tercatat,mahasiswa.kota_asal_raw,"Trim, NULL jika kosong",Pendukung / tidak wajib KPI
+Mahasiswa,status,VARCHAR,Status administratif entitas,mahasiswa.status_raw,Canonical mapping,Pendukung / tidak wajib KPI
+Mata Kuliah,mata_kuliah_key,INTEGER,Kunci pengganti versi atau tanggal,Generated,Surrogate key,AQ-01–04
+Mata Kuliah,kode_mk,VARCHAR,Identitas bisnis mata kuliah,mata_kuliah.kode_mk,Trim,AQ-01–04
+Mata Kuliah,nama_mk,VARCHAR,Nama mata kuliah,mata_kuliah.nama_mk,Standardisasi,AQ-01–04
+Mata Kuliah,sks,INTEGER,Bobot kredit mata kuliah,mata_kuliah.sks,Validasi domain,Pendukung / tidak wajib KPI
+Mata Kuliah,kategori,VARCHAR,Kategori mata kuliah,mata_kuliah.kategori,Standardisasi,Pendukung / tidak wajib KPI
+Mata Kuliah,aktif,BOOLEAN,Status aktif mata kuliah,mata_kuliah.aktif,Validasi dan mapping,Pendukung / tidak wajib KPI
+Program Studi,prodi_key,INTEGER,Kunci pengganti versi atau tanggal,Generated,Surrogate key,AQ-02/03/05
+Program Studi,kode_prodi,VARCHAR,Identitas bisnis prodi,program_studi.kode_prodi,Trim dan uppercase,AQ-02/03/05
+Program Studi,nama_prodi,VARCHAR,Nama resmi prodi,program_studi.nama_prodi,Canonical label,AQ-02/03/05
+Program Studi,fakultas,VARCHAR,Unit fakultas,program_studi.fakultas,Standardisasi,Pendukung / tidak wajib KPI
+Program Studi,departemen,VARCHAR,Unit departemen,program_studi.departemen,Standardisasi,Pendukung / tidak wajib KPI
+Program Studi,status,VARCHAR,Status administratif entitas,program_studi.status,Validasi domain,Pendukung / tidak wajib KPI
+Semester,semester_key,INTEGER,Kunci pengganti versi atau tanggal,Generated,Surrogate key,AQ-01–04
+Semester,semester_id,VARCHAR,Identitas periode akademik,semester.semester_id,Trim,AQ-01–04
+Semester,tahun_akademik,VARCHAR,Tahun akademik,semester.tahun_akademik,Validasi format,AQ-01–04
+Semester,term,VARCHAR,Ganjil atau genap,semester.term,Ganjil atau Genap,AQ-01–04
+Semester,urutan_tahun,INTEGER,Urutan periode akademik,semester.urutan_tahun,Validasi urutan,AQ-01–04
+Semester,tanggal_mulai,DATE,Awal periode akademik,semester.tanggal_mulai,Validasi tanggal,Pendukung / tidak wajib KPI
+Semester,tanggal_selesai,DATE,Akhir periode akademik,semester.tanggal_selesai,Validasi tanggal,Pendukung / tidak wajib KPI
+Tanggal,tanggal_key,INTEGER,Kunci pengganti versi atau tanggal,Generated YYYYMMDD,Unique,AQ-05; pendukung waktu
+Tanggal,tanggal,DATE,Tanggal kalender,Generated calendar,Natural key,AQ-05; pendukung waktu
+Tanggal,hari,INTEGER,Hari dalam bulan,Extract day,1 sampai 31,Pendukung / tidak wajib KPI
+Tanggal,bulan,INTEGER,Bulan kalender,Extract month,1 sampai 12,Pendukung / tidak wajib KPI
+Tanggal,kuartal,INTEGER,Kuartal kalender,Extract quarter,1 sampai 4,Pendukung / tidak wajib KPI
+Tanggal,tahun,INTEGER,Tahun kalender,Extract year,Tahun kalender,AQ-05; pendukung waktu

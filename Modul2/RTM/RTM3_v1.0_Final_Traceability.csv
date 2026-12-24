@@ -1,0 +1,6 @@
+AQ,KPI,Fact,Quality_Rules,Integration,Transformation,Fitness,Grain,Measure,Dimensions
+AQ-01,Course Failure Rate,F-02,DQ02 DQ03 DQ06,IR02 IR07 IR09,TR04 TR05 TR07,Conditionally Ready,G-02,failure_flag / valid_flag,MK; semester
+AQ-02,Multiple Course Failure Rate,F-01 F-02,DQ03 DQ07 DQ08 DQ14,IR01 IR02 IR05 IR11,TR01 TR04 TR05 TR08,Conditionally Ready,G-01/G-02,distinct failed MK / mahasiswa valid,mahasiswa; MK; prodi; semester
+AQ-03,Mean Valid Course Score,F-02,DQ03 DQ05 DQ14,IR02 IR05 IR09,TR01 TR04 TR07,Conditionally Ready,G-02,AVG nilai valid,mahasiswa; prodi; semester
+AQ-04,Mean Score by LMS Engagement Band,F-02 F-03,DQ03 DQ09 DQ17,IR02 IR03 IR10,TR04 TR07 TR09 TR14,Conditionally Ready,G-02/G-03,AVG nilai valid per event band,mahasiswa; MK; semester
+AQ-05,On-Time Graduation Rate Among Recorded Graduates,F-04,DQ10 DQ14 DQ15 DQ20,IR04 IR05 IR12,TR01 TR06 TR10 TR11,Conditionally Ready,G-04,on_time_flag / graduate_count,mahasiswa; prodi; tanggal

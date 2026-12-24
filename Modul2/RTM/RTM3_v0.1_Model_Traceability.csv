@@ -1,0 +1,6 @@
+﻿AQ_ID,Process,Grain,Dimensions,Fact,Measures,Status
+AQ-01,BP-02,G-02,D-02 + D-04,F-02,valid_flag + failure_flag,Conditional
+AQ-02,BP-01 + BP-02,G-01 + G-02,D-01 + D-02 + D-03 + D-04,F-01 + F-02,enrollment_count + valid_flag + failure_flag,Conditional
+AQ-03,BP-02,G-02,D-01 + D-03 + D-04,F-02,nilai_angka + valid_flag,Conditional
+AQ-04,BP-02 + BP-03,G-02 + G-03,D-01 + D-02 + D-04,F-02 + F-03,nilai_angka + valid_flag + event_count,Conditional
+AQ-05,BP-04,G-04,D-01 + D-03 + D-05,F-04,graduate_count + on_time_flag,Conditional

@@ -1,0 +1,219 @@
+    proses     | total_baris | jumlah_grain | grup_duplikat | kelebihan_baris | maksimum_baris_per_grain 
+---------------+-------------+--------------+---------------+-----------------+--------------------------
+ Aktivitas LMS |      200356 |       200326 |            30 |              30 |                        2
+ Kelulusan     |         347 |          345 |             2 |               2 |                        2
+ KRS           |       57025 |        57000 |            25 |              25 |                        2
+ Penilaian     |       57000 |        57000 |             0 |               0 |                        1
+(4 rows)
+
+    proses     | grain_kosong | grup_atribut_identik | grup_atribut_berbeda 
+---------------+--------------+----------------------+----------------------
+ Aktivitas LMS |            0 |                   30 |                    0
+ Kelulusan     |            0 |                    2 |                    0
+ KRS           |            0 |                   25 |                    0
+ Penilaian     |            0 |                    0 |                    0
+(4 rows)
+
+    dimensi    | total_baris | key_kosong | key_unik | kelebihan_key 
+---------------+-------------+------------+----------+---------------
+ Mahasiswa     |        1965 |          0 |     1950 |            15
+ Mata Kuliah   |         208 |          0 |      208 |             0
+ Program Studi |           6 |          0 |        6 |             0
+ Semester      |           8 |          0 |        8 |             0
+(4 rows)
+
+         atribut          | total_baris | missing | variasi_raw | variasi_normalisasi 
+--------------------------+-------------+---------+-------------+---------------------
+ mahasiswa.angkatan       |        1965 |       0 |           4 |                   4
+ mahasiswa.jk_raw         |        1965 |       0 |           6 |                   6
+ mahasiswa.kode_prodi_raw |        1965 |       0 |          12 |                   6
+ mahasiswa.kota_asal_raw  |        1965 |      30 |          20 |                  20
+ mahasiswa.prodi_raw      |        1965 |       0 |          30 |                  19
+ mahasiswa.status_raw     |        1965 |       0 |           5 |                   3
+ mata_kuliah.kategori     |         208 |       0 |           2 |                   2
+ mata_kuliah.sks          |         208 |       0 |           3 |                   3
+ program_studi.fakultas   |           6 |       0 |           1 |                   1
+ semester.term            |           8 |       0 |           2 |                   2
+(10 rows)
+
+  atribut   |            nilai            | frekuensi 
+------------+-----------------------------+-----------
+ angkatan   | 2024                        |       531
+ angkatan   | 2023                        |       504
+ angkatan   | 2022                        |       477
+ angkatan   | 2021                        |       453
+ jk_raw     | L                           |       764
+ jk_raw     | P                           |       764
+ jk_raw     | Perempuan                   |       183
+ jk_raw     | Laki-laki                   |       162
+ jk_raw     | M                           |        53
+ jk_raw     | F                           |        39
+ prodi_raw  | Teknologi Informasi         |       286
+ prodi_raw  | Sistem Informasi            |       281
+ prodi_raw  | Informatika                 |       276
+ prodi_raw  | Sains Data                  |       234
+ prodi_raw  | Bisnis Digital              |       229
+ prodi_raw  | Teknologi Rekayasa Komputer |       224
+ prodi_raw  | IF                          |        34
+ prodi_raw  | DS                          |        25
+ prodi_raw  | Tek. Informasi              |        25
+ prodi_raw  | Teknik Informatika          |        25
+ prodi_raw  | TI                          |        25
+ prodi_raw  | TEKNOLOGI INFORMASI         |        24
+ prodi_raw  | BD                          |        21
+ prodi_raw  | informatika                 |        20
+ prodi_raw  | Sistem informasi            |        19
+ prodi_raw  | Bisnis Dig.                 |        18
+ prodi_raw  | SISTEM INFORMASI            |        18
+ prodi_raw  | SI                          |        17
+ prodi_raw  | Sist. Informasi             |        17
+ prodi_raw  | INFORMATIKA                 |        16
+ prodi_raw  | Tek. Rekayasa Komputer      |        16
+ prodi_raw  | TRK                         |        16
+ prodi_raw  | Bisnis digital              |        15
+ prodi_raw  | Sains data                  |        15
+ prodi_raw  | Teknologi informasi         |        13
+ prodi_raw  | TR                          |        13
+ prodi_raw  | BISNIS DIGITAL              |        12
+ prodi_raw  | TEKNOLOGI REKAYASA KOMPUTER |        12
+ prodi_raw  | SAINS DATA                  |        11
+ prodi_raw  | Data Science                |         8
+ sks        | 3                           |       144
+ sks        | 2                           |        63
+ sks        | 6                           |         1
+ status_raw | Aktif                       |      1567
+ status_raw | Lulus                       |       348
+ status_raw | AKTIF                       |        18
+ status_raw | Aktif                       |        16
+ status_raw | cuti                        |         9
+ status_raw | Cuti                        |         7
+ term       | Ganjil                      |         4
+ term       | Genap                       |         4
+(51 rows)
+
+ grup_duplikat | kelebihan_baris | grup_identik | grup_berbeda | maksimum_baris_per_nim 
+---------------+-----------------+--------------+--------------+------------------------
+            15 |              15 |           15 |            0 |                      2
+(1 row)
+
+     measure      | total_baris | missing | non_numeric | invalid_domain | valid_domain | minimum | maksimum | rata_rata_valid 
+------------------+-------------+---------+-------------+----------------+--------------+---------+----------+-----------------
+ durasi_menit     |      200356 |       0 |           0 |              0 |       200356 |       1 |      111 |         14.4694
+ ipk_final        |         347 |       0 |           0 |              0 |          347 |    2.26 |     3.43 |          2.9235
+ masa_studi_bulan |         347 |       0 |           0 |              0 |          347 |      46 |       47 |         46.1124
+ nilai_angka      |       57000 |      20 |           0 |             12 |        56968 |     -18 |      106 |         77.3994
+(4 rows)
+
+ total_nilai | nilai_valid | nilai_invalid | nilai_gagal | nilai_lulus | failure_rate_pct | mean_valid_score 
+-------------+-------------+---------------+-------------+-------------+------------------+------------------
+       57000 |       56968 |            32 |        1757 |       55211 |           3.0842 |          77.3994
+(1 row)
+
+ status_raw | total_baris | mahasiswa_unik 
+------------+-------------+----------------
+ Ya         |         347 |            345
+(1 row)
+
+     fact      | total_baris | identifier_kosong | identifier_unik | kelebihan_identifier 
+---------------+-------------+-------------------+-----------------+----------------------
+ Aktivitas LMS |      200356 |                 0 |          200326 |                   30
+ Kelulusan     |         347 |                 0 |             345 |                    2
+ KRS           |       57025 |                 0 |           57000 |                   25
+ Penilaian     |       57000 |                 0 |           57000 |                    0
+(4 rows)
+
+     fact      | total_baris | mahasiswa_tidak_match | mk_tidak_match | semester_tidak_match 
+---------------+-------------+-----------------------+----------------+----------------------
+ Aktivitas LMS |      200356 |                     0 |              0 |                    0
+ Kelulusan     |         347 |                     0 |              0 |                    0
+ KRS           |       57025 |                     0 |              0 |                    0
+ Penilaian     |       57000 |                     0 |              0 |                    0
+(4 rows)
+
+ total_record_unik | kode_kosong | kode_match | kode_tidak_match 
+-------------------+-------------+------------+------------------
+              1950 |           0 |       1950 |                0
+(1 row)
+
+          prodi_raw          | kode_normalisasi |       canonical_prodi       | frekuensi 
+-----------------------------+------------------+-----------------------------+-----------
+ BD                          | BD               | Bisnis Digital              |        20
+ Bisnis Dig.                 | BD               | Bisnis Digital              |        18
+ Bisnis digital              | BD               | Bisnis Digital              |        14
+ Bisnis Digital              | BD               | Bisnis Digital              |       227
+ BISNIS DIGITAL              | BD               | Bisnis Digital              |        12
+ IF                          | IF               | Informatika                 |        34
+ informatika                 | IF               | Informatika                 |        19
+ Informatika                 | IF               | Informatika                 |       275
+ INFORMATIKA                 | IF               | Informatika                 |        16
+ Teknik Informatika          | IF               | Informatika                 |        25
+ Data Science                | DS               | Sains Data                  |         8
+ DS                          | DS               | Sains Data                  |        25
+ Sains data                  | DS               | Sains Data                  |        15
+ Sains Data                  | DS               | Sains Data                  |       232
+ SAINS DATA                  | DS               | Sains Data                  |        11
+ SI                          | SI               | Sistem Informasi            |        17
+ Sist. Informasi             | SI               | Sistem Informasi            |        17
+ Sistem informasi            | SI               | Sistem Informasi            |        19
+ Sistem Informasi            | SI               | Sistem Informasi            |       279
+ SISTEM INFORMASI            | SI               | Sistem Informasi            |        18
+ Tek. Informasi              | TI               | Teknologi Informasi         |        25
+ Teknologi informasi         | TI               | Teknologi Informasi         |        13
+ Teknologi Informasi         | TI               | Teknologi Informasi         |       284
+ TEKNOLOGI INFORMASI         | TI               | Teknologi Informasi         |        23
+ TI                          | TI               | Teknologi Informasi         |        24
+ Tek. Rekayasa Komputer      | TR               | Teknologi Rekayasa Komputer |        16
+ Teknologi Rekayasa Komputer | TR               | Teknologi Rekayasa Komputer |       223
+ TEKNOLOGI REKAYASA KOMPUTER | TR               | Teknologi Rekayasa Komputer |        12
+ TR                          | TR               | Teknologi Rekayasa Komputer |        13
+ TRK                         | TR               | Teknologi Rekayasa Komputer |        16
+(30 rows)
+
+ status_raw  |    status_derived     | jumlah 
+-------------+-----------------------+--------
+ Lulus       | Invalid domain        |     12
+ Lulus       | Lulus                 |  55211
+ Lulus       | Missing or nonnumeric |     19
+ Tidak Lulus | Gagal                 |   1757
+ Tidak Lulus | Missing or nonnumeric |      1
+(5 rows)
+
+        pemeriksaan        | jumlah 
+---------------------------+--------
+ KRS tanpa nilai           |      0
+ Nilai tanpa KRS           |      0
+ LMS grain tanpa KRS       |      0
+ Nilai tanpa aktivitas LMS |      0
+ LMS grain tanpa nilai     |      0
+(5 rows)
+
+           atribut           |     format_tanggal      | jumlah 
+-----------------------------+-------------------------+--------
+ aktivitas_lms.waktu_event   | ISO timestamp candidate | 200356
+ kelulusan.tanggal_lulus_raw | YYYY-MM-DD              |    347
+ krs.tanggal_ambil_raw       | Other format            |   5746
+ krs.tanggal_ambil_raw       | Slash date candidate    |  10266
+ krs.tanggal_ambil_raw       | YYYY-MM-DD              |  41013
+ mahasiswa.tanggal_lahir_raw | Other format            |    192
+ mahasiswa.tanggal_lahir_raw | Slash date candidate    |    337
+ mahasiswa.tanggal_lahir_raw | YYYY-MM-DD              |   1436
+ mahasiswa.tanggal_masuk_raw | Other format            |    190
+ mahasiswa.tanggal_masuk_raw | Slash date candidate    |    346
+ mahasiswa.tanggal_masuk_raw | YYYY-MM-DD              |   1429
+ nilai.tanggal_input_raw     | Other format            |   5864
+ nilai.tanggal_input_raw     | Slash date candidate    |  10233
+ nilai.tanggal_input_raw     | YYYY-MM-DD              |  40903
+ semester.tanggal_mulai      | YYYY-MM-DD              |      8
+ semester.tanggal_selesai    | YYYY-MM-DD              |      8
+(16 rows)
+
+ kode_prodi |         nama_prodi          |               fakultas               | status 
+------------+-----------------------------+--------------------------------------+--------
+ BD         | Bisnis Digital              | Fakultas Teknologi dan Sains Digital | Aktif
+ DS         | Sains Data                  | Fakultas Teknologi dan Sains Digital | Aktif
+ IF         | Informatika                 | Fakultas Teknologi dan Sains Digital | Aktif
+ SI         | Sistem Informasi            | Fakultas Teknologi dan Sains Digital | Aktif
+ TI         | Teknologi Informasi         | Fakultas Teknologi dan Sains Digital | Aktif
+ TR         | Teknologi Rekayasa Komputer | Fakultas Teknologi dan Sains Digital | Aktif
+(6 rows)
+

@@ -1,0 +1,41 @@
+Dimension,Attribute,Decision,Reason,AQ
+Mahasiswa,mahasiswa_key,Keep,Kunci pengganti versi atau tanggal,AQ-01–05
+Mahasiswa,nim,Keep,Identitas bisnis mahasiswa,AQ-01–05
+Mahasiswa,jenis_kelamin,Keep,Kategori jenis kelamin,Pendukung / tidak wajib KPI
+Mahasiswa,angkatan,Keep,Tahun masuk/cohort,AQ-01–05
+Mahasiswa,kota_asal,Keep,Kota asal tercatat,Pendukung / tidak wajib KPI
+Mahasiswa,status,Keep,Status administratif entitas,Pendukung / tidak wajib KPI
+Mata Kuliah,mata_kuliah_key,Keep,Kunci pengganti versi atau tanggal,AQ-01–04
+Mata Kuliah,kode_mk,Keep,Identitas bisnis mata kuliah,AQ-01–04
+Mata Kuliah,nama_mk,Keep,Nama mata kuliah,AQ-01–04
+Mata Kuliah,sks,Keep,Bobot kredit mata kuliah,Pendukung / tidak wajib KPI
+Mata Kuliah,kategori,Keep,Kategori mata kuliah,Pendukung / tidak wajib KPI
+Mata Kuliah,aktif,Keep,Status aktif mata kuliah,Pendukung / tidak wajib KPI
+Program Studi,prodi_key,Keep,Kunci pengganti versi atau tanggal,AQ-02/03/05
+Program Studi,kode_prodi,Keep,Identitas bisnis prodi,AQ-02/03/05
+Program Studi,nama_prodi,Keep,Nama resmi prodi,AQ-02/03/05
+Program Studi,fakultas,Keep,Unit fakultas,Pendukung / tidak wajib KPI
+Program Studi,departemen,Keep,Unit departemen,Pendukung / tidak wajib KPI
+Program Studi,status,Keep,Status administratif entitas,Pendukung / tidak wajib KPI
+Semester,semester_key,Keep,Kunci pengganti versi atau tanggal,AQ-01–04
+Semester,semester_id,Keep,Identitas periode akademik,AQ-01–04
+Semester,tahun_akademik,Keep,Tahun akademik,AQ-01–04
+Semester,term,Keep,Ganjil atau genap,AQ-01–04
+Semester,urutan_tahun,Keep,Urutan periode akademik,AQ-01–04
+Semester,tanggal_mulai,Keep,Awal periode akademik,Pendukung / tidak wajib KPI
+Semester,tanggal_selesai,Keep,Akhir periode akademik,Pendukung / tidak wajib KPI
+Tanggal,tanggal_key,Keep,Kunci pengganti versi atau tanggal,AQ-05; pendukung waktu
+Tanggal,tanggal,Keep,Tanggal kalender,AQ-05; pendukung waktu
+Tanggal,hari,Keep,Hari dalam bulan,Pendukung / tidak wajib KPI
+Tanggal,bulan,Keep,Bulan kalender,Pendukung / tidak wajib KPI
+Tanggal,kuartal,Keep,Kuartal kalender,Pendukung / tidak wajib KPI
+Tanggal,tahun,Keep,Tahun kalender,AQ-05; pendukung waktu
+Mahasiswa,nama,Exclude,Tidak diperlukan KPI; minimisasi identitas,Pendukung / tidak wajib KPI
+Mahasiswa,email_kampus,Exclude,Tidak diperlukan KPI,Pendukung / tidak wajib KPI
+Mahasiswa,tanggal_lahir_raw,Exclude,Tidak diperlukan KPI,Pendukung / tidak wajib KPI
+Mahasiswa,tanggal_masuk_raw,Review,Format campuran; angkatan sudah tersedia,Pendukung / tidak wajib KPI
+Mahasiswa,prodi_raw,Exclude,Label mentah hanya staging,Pendukung / tidak wajib KPI
+Mahasiswa,kode_prodi_raw,Review,Lookup prodi; histori assignment belum tersedia,Pendukung / tidak wajib KPI
+Mata Kuliah,semester_rekomendasi,Exclude,Bukan semester kejadian,Pendukung / tidak wajib KPI
+Mata Kuliah,kode_prodi,Review,Prodi pemilik MK berbeda dari prodi mahasiswa,Pendukung / tidak wajib KPI
+Tanggal,timestamp,Exclude,Grain kalender harian; timestamp tetap di staging,Pendukung / tidak wajib KPI

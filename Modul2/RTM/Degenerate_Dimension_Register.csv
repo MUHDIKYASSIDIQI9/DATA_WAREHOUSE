@@ -1,0 +1,5 @@
+﻿Fact,Identifier,Source_Rows,Empty,Unique,Excess,Decision
+F-01,krs_id,57025,0,57000,25,Candidate event identifier
+F-02,nilai_id,57000,0,57000,0,Audit identifier
+F-03,lms_event_id,200356,0,200326,30,Degenerate dimension
+F-04,kelulusan_id,347,0,345,2,Audit identifier

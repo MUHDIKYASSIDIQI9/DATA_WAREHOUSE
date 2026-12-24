@@ -1,0 +1,11 @@
+atribut,total_baris,missing,variasi_raw,variasi_normalisasi
+mahasiswa.angkatan,1965,0,4,4
+mahasiswa.jk_raw,1965,0,6,6
+mahasiswa.kode_prodi_raw,1965,0,12,6
+mahasiswa.kota_asal_raw,1965,30,20,20
+mahasiswa.prodi_raw,1965,0,30,19
+mahasiswa.status_raw,1965,0,5,3
+mata_kuliah.kategori,208,0,2,2
+mata_kuliah.sks,208,0,3,3
+program_studi.fakultas,6,0,1,1
+semester.term,8,0,2,2

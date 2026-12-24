@@ -1,0 +1,6 @@
+﻿AQ_ID,Dimensions,Relevant_Attributes,Status
+AQ-01,D-02 + D-04,kode_mk + nama_mk + semester_id,Conditional
+AQ-02,D-01 + D-02 + D-03 + D-04,nim + kode_mk + nama_prodi + semester_id,Conditional
+AQ-03,D-01 + D-03 + D-04,nim + nama_prodi + urutan_tahun + term,Conditional
+AQ-04,D-01 + D-02 + D-04,nim + kode_mk + semester_id,Conditional
+AQ-05,D-01 + D-03 + D-05,angkatan + nama_prodi + tahun,Conditional

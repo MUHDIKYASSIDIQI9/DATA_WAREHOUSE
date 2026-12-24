@@ -1,0 +1,6 @@
+﻿AQ_ID,KPI,Fact,Grain,Measures,Dimensions
+AQ-01,Course Failure Rate,F-02,G-02,failure_flag + valid_flag,D-02 + D-04
+AQ-02,Multiple Course Failure Rate,F-01 + F-02,G-01 + G-02,enrollment_count + failure_flag + valid_flag,D-01 + D-02 + D-03 + D-04
+AQ-03,Mean Valid Course Score,F-02,G-02,nilai_angka + valid_flag,D-01 + D-03 + D-04
+AQ-04,Mean Score by LMS Engagement Band,F-02 + F-03,G-02 + G-03,nilai_angka + valid_flag + event_count,D-01 + D-02 + D-04
+AQ-05,On-Time Graduation Rate Among Recorded Graduates,F-04,G-04,graduate_count + on_time_flag,D-01 + D-03 + D-05

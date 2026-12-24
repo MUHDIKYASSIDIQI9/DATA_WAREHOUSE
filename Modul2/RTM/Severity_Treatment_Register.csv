@@ -1,0 +1,15 @@
+﻿Issue,Severity,Treatment,Auto_Correct,Validation
+Duplicate mahasiswa,Critical,Deduplicate identical rows only,Conditional,One source entity per NIM
+Duplicate KRS,High,Deduplicate identical grain,Conditional,One enrollment per grain
+Duplicate LMS,High,Deduplicate same event ID and payload,Conditional,Unique event ID
+Duplicate kelulusan,High,Deduplicate identical outcome,Conditional,One official outcome per student
+Missing score,High,Preserve NULL and flag,No,valid_flag equals 0
+Invalid score,High,Quarantine measure and preserve raw,No,Excluded from valid score KPI
+Prodi label variation,High,Map using normalized master code,Yes,Canonical prodi exists
+Gender variation,Medium,Standardize if retained,Yes,Canonical domain
+Status variation,Medium,Standardize label,Yes,Canonical domain
+Missing city,Medium,Preserve NULL,No,Missing count recorded
+Mixed date format,High,Parse verified formats only,Conditional,Valid calendar date
+Historical prodi unavailable,High,Flag historical limitation,No,No invented history
+Only on-time graduates,High,Report coverage limitation,No,No invented late graduates
+Unverified accuracy,High,Refer to authoritative source,No,Official confirmation

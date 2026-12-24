@@ -1,0 +1,5 @@
+Process,Fact,Grain,AQ
+KRS,fact_krs,Mahasiswa-MK-semester,AQ-02
+Penilaian,fact_penilaian,Mahasiswa-MK-semester,AQ-01/02/03/04
+Aktivitas LMS,fact_aktivitas_lms,Event unik,AQ-04
+Kelulusan,fact_kelulusan,Outcome resmi mahasiswa,AQ-05

@@ -1,0 +1,17 @@
+﻿Rule_ID,Target,Validation,Expected_Result
+VR01,dim_mahasiswa,Current rows per natural key,Exactly one
+VR02,fact_krs,Duplicate grain count,Zero
+VR03,fact_penilaian,Duplicate grain count,Zero
+VR04,fact_aktivitas_lms,Duplicate event ID count,Zero
+VR05,fact_kelulusan,Duplicate official outcome count,Zero
+VR06,fact_penilaian,Valid score outside 0 to 100,Zero
+VR07,fact_penilaian,Invalid score counted as pass or fail,Zero
+VR08,dim_program_studi,Unresolved canonical codes,Zero or documented exception
+VR09,fact tables,Orphan surrogate foreign keys,Zero
+VR10,dim_tanggal,Invalid calendar dates,Zero
+VR11,SCD Type 2,Overlapping effective periods,Zero
+VR12,SCD Type 2,Current versions per natural key,Exactly one
+VR13,AQ04,Row multiplication after LMS aggregate join,Zero
+VR14,fact reconciliation,Source equals accepted plus duplicates plus quarantined,Reconciled
+VR15,KPI denominator,Zero denominator handling,Return NULL
+VR16,Historical prodi,Unsupported historical attribution,Explicitly flagged

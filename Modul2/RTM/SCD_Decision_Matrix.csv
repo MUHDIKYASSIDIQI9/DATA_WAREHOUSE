@@ -1,0 +1,9 @@
+﻿ID,Dimension,Attribute,Scenario,Change_Type,Frequency,Impact,History,SCD,Reason
+SCD01,dim_program_studi,nama_prodi,Koreksi typo,Correction,Low,Medium,No,1,Perbaikan label
+SCD02,dim_mahasiswa,status,Koreksi kapitalisasi,Correction,Low,Low,No,1,Standardisasi
+SCD03,dim_mata_kuliah,nama_mk,Koreksi typo,Correction,Low,Medium,No,1,Perbaikan nama
+SCD04,dim_semester,tanggal_mulai,Koreksi tanggal resmi,Correction,Low,Medium,No,1,Koreksi kalender
+SCD05,dim_mahasiswa,angkatan,Koreksi tahun masuk,Correction,Low,High,No,1,Koreksi data resmi
+SCD06,dim_mahasiswa,status,Aktif menjadi Cuti,Business Change,Medium,High,Yes,2,Histori status
+SCD07,dim_mata_kuliah,sks,Perubahan SKS resmi,Business Change,Low,High,Yes,2,Histori kurikulum
+SCD08,dim_program_studi,fakultas,Perubahan organisasi resmi,Business Change,Low,High,Yes,2,Histori organisasi

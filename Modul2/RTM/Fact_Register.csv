@@ -1,0 +1,5 @@
+﻿Fact_ID,Fact,Process,Grain,Fact_Type,Source,Source_Rows,Unique_Grain
+F-01,fact_krs,BP-01,G-01,Factless Fact,src.krs,57025,57000
+F-02,fact_penilaian,BP-02,G-02,Transaction Fact,src.nilai,57000,57000
+F-03,fact_aktivitas_lms,BP-03,G-03,Transaction Fact,src.aktivitas_lms,200356,200326
+F-04,fact_kelulusan,BP-04,G-04,Transaction Fact,src.kelulusan,347,345

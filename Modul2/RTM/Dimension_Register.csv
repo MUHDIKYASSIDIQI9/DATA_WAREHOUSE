@@ -1,0 +1,6 @@
+﻿Dimension_ID,Dimension,Natural_Key,Surrogate_Key,Source,SCD_Candidate
+D-01,dim_mahasiswa,nim,mahasiswa_key,src.mahasiswa,Type 1 or Type 2
+D-02,dim_mata_kuliah,kode_mk,mata_kuliah_key,src.mata_kuliah,Type 1 or Type 2
+D-03,dim_program_studi,kode_prodi,prodi_key,src.program_studi,Type 1 or Type 2
+D-04,dim_semester,semester_id,semester_key,src.semester,Type 0 or Type 1
+D-05,dim_tanggal,tanggal,tanggal_key,Generated Calendar,Type 0

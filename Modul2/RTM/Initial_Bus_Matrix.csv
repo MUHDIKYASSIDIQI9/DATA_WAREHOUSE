@@ -1,0 +1,5 @@
+﻿Business_Process,Fact,Mahasiswa,Mata_Kuliah,Program_Studi,Semester,Tanggal
+KRS,fact_krs,1,1,1,1,1
+Penilaian,fact_penilaian,1,1,1,1,1
+Aktivitas LMS,fact_aktivitas_lms,1,1,1,1,1
+Kelulusan,fact_kelulusan,1,0,1,0,1

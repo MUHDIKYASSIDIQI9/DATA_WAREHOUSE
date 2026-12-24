@@ -1,0 +1,16 @@
+﻿Rule_ID,Target,Source,Rule,Rule_Type,Validation
+TR01,dim_program_studi,mahasiswa.kode_prodi_raw,Uppercase trim and master lookup,Technical,Canonical code exists
+TR02,student status,mahasiswa.status_raw,Trim and map,Technical,Canonical domain
+TR03,gender staging,mahasiswa.jk_raw,Map recognized labels,Technical,Canonical domain
+TR04,valid_flag,nilai.nilai_angka,1 if numeric 0 to 100 else 0,Business,Binary flag
+TR05,failure_flag,nilai.nilai_angka,1 if valid below 60 else 0 if valid else NULL,Business,Consistent with valid score
+TR06,dim_tanggal,fact event dates,Parse verified formats to date,Technical,Valid calendar date
+TR07,fact_penilaian.nilai_angka,nilai.nilai_angka,Invalid values become NULL in analytical measure,Quality,Raw value retained in audit
+TR08,fact_krs,src.krs,Deduplicate identical grain,Quality,Unique grain
+TR09,fact_aktivitas_lms,src.aktivitas_lms,Deduplicate identical event ID and payload,Quality,Unique event ID
+TR10,fact_kelulusan,src.kelulusan,Deduplicate verified identical outcome,Quality,Unique student outcome
+TR11,on_time_flag,status_tepat_waktu,Map verified Ya to 1 and verified Tidak to 0,Business,Unknown remains NULL
+TR12,surrogate foreign keys,dimension lookup,Resolve appropriate dimension version,Technical,Valid FK or approved unknown
+TR13,dimension history,verified business change,Create SCD Type 2 version,Business,Nonoverlapping effective periods
+TR14,event_count,unique LMS event,Assign 1 per unique event,Business,Count equals unique events
+TR15,dim_mahasiswa,src.mahasiswa,Deduplicate identical NIM records,Quality,Unique current entity

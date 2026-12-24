@@ -1,0 +1,9 @@
+﻿Fact_FK,Dimension,Dimension_PK,Source_Lookup,Unknown_Member
+mahasiswa_key,dim_mahasiswa,mahasiswa_key,nim,Required
+mata_kuliah_key,dim_mata_kuliah,mata_kuliah_key,kode_mk,Required
+prodi_key,dim_program_studi,prodi_key,mahasiswa.kode_prodi_raw,Required
+semester_key,dim_semester,semester_key,semester_id,Required
+tanggal_ambil_key,dim_tanggal,tanggal_key,krs.tanggal_ambil_raw,Required
+tanggal_input_key,dim_tanggal,tanggal_key,nilai.tanggal_input_raw,Required
+tanggal_event_key,dim_tanggal,tanggal_key,aktivitas_lms.waktu_event,Required
+tanggal_lulus_key,dim_tanggal,tanggal_key,kelulusan.tanggal_lulus_raw,Required

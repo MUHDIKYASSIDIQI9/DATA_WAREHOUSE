@@ -1,0 +1,13 @@
+﻿Rule_ID,Source_A,Source_B,Join_Match,Validation
+IR01,mahasiswa,krs,nim,Unique student lookup
+IR02,mahasiswa,nilai,nim,Unique student lookup
+IR03,mahasiswa,aktivitas_lms,nim,Unique student lookup
+IR04,mahasiswa,kelulusan,nim,Unique student lookup
+IR05,mahasiswa,program_studi,Normalized kode_prodi_raw equals kode_prodi,Canonical code exists
+IR06,krs mata_kuliah references,mata_kuliah,kode_mk,Course exists
+IR07,nilai mata_kuliah references,mata_kuliah,kode_mk,Course exists
+IR08,LMS mata_kuliah references,mata_kuliah,kode_mk,Course exists
+IR09,KRS nilai LMS,semester,semester_id,Semester exists
+IR10,nilai,aktivitas_lms,nim plus kode_mk plus semester_id,Aggregate LMS before left join
+IR11,krs,nilai,nim plus kode_mk plus semester_id,Coverage reconciliation
+IR12,fact date roles,dim_tanggal,Validated event date,Valid date or unknown key

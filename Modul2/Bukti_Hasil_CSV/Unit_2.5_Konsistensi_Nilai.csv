@@ -1,0 +1,6 @@
+status_raw,status_derived,jumlah
+Lulus,Invalid domain,12
+Lulus,Lulus,55211
+Lulus,Missing or nonnumeric,19
+Tidak Lulus,Gagal,1757
+Tidak Lulus,Missing or nonnumeric,1

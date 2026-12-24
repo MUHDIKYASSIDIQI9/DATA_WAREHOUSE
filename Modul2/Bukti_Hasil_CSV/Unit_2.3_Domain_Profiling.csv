@@ -1,0 +1,52 @@
+atribut,nilai,frekuensi
+angkatan,2024,531
+angkatan,2023,504
+angkatan,2022,477
+angkatan,2021,453
+jk_raw,L,764
+jk_raw,P,764
+jk_raw,Perempuan,183
+jk_raw,Laki-laki,162
+jk_raw,M,53
+jk_raw,F,39
+prodi_raw,Teknologi Informasi,286
+prodi_raw,Sistem Informasi,281
+prodi_raw,Informatika,276
+prodi_raw,Sains Data,234
+prodi_raw,Bisnis Digital,229
+prodi_raw,Teknologi Rekayasa Komputer,224
+prodi_raw,IF,34
+prodi_raw,DS,25
+prodi_raw,Tek. Informasi,25
+prodi_raw,Teknik Informatika,25
+prodi_raw,TI,25
+prodi_raw,TEKNOLOGI INFORMASI,24
+prodi_raw,BD,21
+prodi_raw,informatika,20
+prodi_raw,Sistem informasi,19
+prodi_raw,Bisnis Dig.,18
+prodi_raw,SISTEM INFORMASI,18
+prodi_raw,SI,17
+prodi_raw,Sist. Informasi,17
+prodi_raw,INFORMATIKA,16
+prodi_raw,Tek. Rekayasa Komputer,16
+prodi_raw,TRK,16
+prodi_raw,Bisnis digital,15
+prodi_raw,Sains data,15
+prodi_raw,Teknologi informasi,13
+prodi_raw,TR,13
+prodi_raw,BISNIS DIGITAL,12
+prodi_raw,TEKNOLOGI REKAYASA KOMPUTER,12
+prodi_raw,SAINS DATA,11
+prodi_raw,Data Science,8
+sks,3,144
+sks,2,63
+sks,6,1
+status_raw,Aktif,1567
+status_raw,Lulus,348
+status_raw,AKTIF,18
+status_raw,Aktif ,16
+status_raw,cuti,9
+status_raw,Cuti,7
+term,Ganjil,4
+term,Genap,4
