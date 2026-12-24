@@ -1,0 +1,10 @@
+semester_id,tahun_akademik,term,peringkat,kode_mk,nama_mk,program_studi_pemilik,nilai_valid,nilai_gagal,failure_rate_pct
+2021G,2021/2022,Ganjil,1,BD103,Pemrograman Dasar,Bisnis Digital,67,4,5.9701
+2021E,2021/2022,Genap,1,BD202,Basis Data,Bisnis Digital,67,4,5.9701
+2022G,2022/2023,Ganjil,1,SI302,Proses Bisnis,Sistem Informasi,81,5,6.1728
+2022E,2022/2023,Genap,1,BD202,Basis Data,Bisnis Digital,71,9,12.6761
+2023G,2023/2024,Ganjil,1,BD501,Business Intelligence,Bisnis Digital,67,7,10.4478
+2023G,2023/2024,Ganjil,1,BD504,Fintech,Bisnis Digital,67,7,10.4478
+2023E,2023/2024,Genap,1,SI604,Proyek SI,Sistem Informasi,81,9,11.1111
+2024G,2024/2025,Ganjil,1,SI703,Big Data Bisnis,Sistem Informasi,80,13,16.2500
+2024E,2024/2025,Genap,1,TR601,Robotika,Teknologi Rekayasa Komputer,68,10,14.7059

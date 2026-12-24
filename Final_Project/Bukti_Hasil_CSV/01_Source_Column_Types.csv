@@ -1,0 +1,77 @@
+table_name,ordinal_position,column_name,data_type,is_nullable
+aktivitas_lms,1,lms_event_id,character varying,YES
+aktivitas_lms,2,nim,character varying,YES
+aktivitas_lms,3,kode_mk,character varying,YES
+aktivitas_lms,4,semester_id,character varying,YES
+aktivitas_lms,5,waktu_event,character varying,YES
+aktivitas_lms,6,tipe_event,character varying,YES
+aktivitas_lms,7,durasi_menit,integer,YES
+aktivitas_lms,8,skor_kuis,real,YES
+aktivitas_lms,9,platform,character varying,YES
+dosen,1,nidn,integer,YES
+dosen,2,nama_dosen,character varying,YES
+dosen,3,jk_raw,character varying,YES
+dosen,4,unit_prodi_raw,character varying,YES
+dosen,5,jabatan_akademik,character varying,YES
+dosen,6,tanggal_masuk_raw,character varying,YES
+dosen,7,status,character varying,YES
+kelulusan,1,kelulusan_id,character varying,YES
+kelulusan,2,nim,character varying,YES
+kelulusan,3,tanggal_lulus_raw,character varying,YES
+kelulusan,4,ipk_final,real,YES
+kelulusan,5,masa_studi_bulan,integer,YES
+kelulusan,6,predikat,character varying,YES
+kelulusan,7,status_tepat_waktu,character varying,YES
+krs,1,krs_id,character varying,YES
+krs,2,nim,character varying,YES
+krs,3,kode_mk,character varying,YES
+krs,4,semester_id,character varying,YES
+krs,5,kelas,character varying,YES
+krs,6,status_krs,character varying,YES
+krs,7,tanggal_ambil_raw,character varying,YES
+krs,8,sumber_sistem,character varying,YES
+mahasiswa,1,nim,character varying,YES
+mahasiswa,2,nama,character varying,YES
+mahasiswa,3,jk_raw,character varying,YES
+mahasiswa,4,tanggal_lahir_raw,character varying,YES
+mahasiswa,5,kota_asal_raw,character varying,YES
+mahasiswa,6,kode_prodi_raw,character varying,YES
+mahasiswa,7,prodi_raw,character varying,YES
+mahasiswa,8,angkatan,integer,YES
+mahasiswa,9,tanggal_masuk_raw,character varying,YES
+mahasiswa,10,status_raw,character varying,YES
+mahasiswa,11,email_kampus,character varying,YES
+mata_kuliah,1,kode_mk,character varying,YES
+mata_kuliah,2,nama_mk,character varying,YES
+mata_kuliah,3,kode_prodi,character varying,YES
+mata_kuliah,4,sks,integer,YES
+mata_kuliah,5,semester_rekomendasi,integer,YES
+mata_kuliah,6,kategori,character varying,YES
+mata_kuliah,7,aktif,character varying,YES
+nilai,1,nilai_id,character varying,YES
+nilai,2,nim,character varying,YES
+nilai,3,kode_mk,character varying,YES
+nilai,4,semester_id,character varying,YES
+nilai,5,nilai_angka,real,YES
+nilai,6,nilai_huruf,character varying,YES
+nilai,7,status_lulus,character varying,YES
+nilai,8,tanggal_input_raw,character varying,YES
+pembayaran,1,pembayaran_id,character varying,YES
+pembayaran,2,nim,character varying,YES
+pembayaran,3,semester_id,character varying,YES
+pembayaran,4,tanggal_bayar_raw,character varying,YES
+pembayaran,5,nominal_tagihan,integer,YES
+pembayaran,6,nominal_bayar,integer,YES
+pembayaran,7,status_pembayaran,character varying,YES
+pembayaran,8,kanal,character varying,YES
+program_studi,1,kode_prodi,character varying,YES
+program_studi,2,nama_prodi,character varying,YES
+program_studi,3,fakultas,character varying,YES
+program_studi,4,departemen,character varying,YES
+program_studi,5,status,character varying,YES
+semester,1,semester_id,character varying,YES
+semester,2,tahun_akademik,character varying,YES
+semester,3,term,character varying,YES
+semester,4,urutan_tahun,integer,YES
+semester,5,tanggal_mulai,character varying,YES
+semester,6,tanggal_selesai,character varying,YES

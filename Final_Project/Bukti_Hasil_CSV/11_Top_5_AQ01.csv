@@ -1,0 +1,51 @@
+semester_id,tahun_akademik,term,peringkat,kode_mk,nama_mk,program_studi_pemilik,nilai_valid,nilai_gagal,failure_rate_pct
+2021G,2021/2022,Ganjil,1,BD103,Pemrograman Dasar,Bisnis Digital,67,4,5.9701
+2021G,2021/2022,Ganjil,2,BD101,Pengantar Bisnis Digital,Bisnis Digital,67,3,4.4776
+2021G,2021/2022,Ganjil,2,BD104,Matematika Bisnis,Bisnis Digital,67,3,4.4776
+2021G,2021/2022,Ganjil,3,SI101,Pengantar Sistem Informasi,Sistem Informasi,81,3,3.7037
+2021G,2021/2022,Ganjil,4,SI102,Logika Sistem,Sistem Informasi,81,2,2.4691
+2021G,2021/2022,Ganjil,4,SI104,Matematika Bisnis,Sistem Informasi,81,2,2.4691
+2021G,2021/2022,Ganjil,5,IF101,Dasar Informatika,Informatika,85,2,2.3529
+2021E,2021/2022,Genap,1,BD202,Basis Data,Bisnis Digital,67,4,5.9701
+2021E,2021/2022,Genap,2,SI203,Jaringan Bisnis,Sistem Informasi,81,4,4.9383
+2021E,2021/2022,Genap,3,TI202,Basis Data,Teknologi Informasi,84,4,4.7619
+2021E,2021/2022,Genap,4,TR201,Elektronika Dasar,Teknologi Rekayasa Komputer,65,3,4.6154
+2021E,2021/2022,Genap,5,SI202,Basis Data,Sistem Informasi,81,3,3.7037
+2021E,2021/2022,Genap,5,SI204,Sistem Operasi,Sistem Informasi,81,3,3.7037
+2022G,2022/2023,Ganjil,1,SI302,Proses Bisnis,Sistem Informasi,81,5,6.1728
+2022G,2022/2023,Ganjil,2,BD304,UX Bisnis,Bisnis Digital,67,4,5.9701
+2022G,2022/2023,Ganjil,3,IF302,Teori Bahasa dan Automata,Informatika,85,5,5.8824
+2022G,2022/2023,Ganjil,3,TI302,Analisis Proses Bisnis,Teknologi Informasi,85,5,5.8824
+2022G,2022/2023,Ganjil,3,TR102,Logika Digital,Teknologi Rekayasa Komputer,68,4,5.8824
+2022G,2022/2023,Ganjil,4,TI103,Pemrograman Dasar,Teknologi Informasi,90,5,5.5556
+2022G,2022/2023,Ganjil,5,SI301,Pemrograman Web,Sistem Informasi,81,4,4.9383
+2022G,2022/2023,Ganjil,5,SI304,UX Design,Sistem Informasi,81,4,4.9383
+2022E,2022/2023,Genap,1,BD202,Basis Data,Bisnis Digital,71,9,12.6761
+2022E,2022/2023,Genap,2,TR202,Basis Data,Teknologi Rekayasa Komputer,68,6,8.8235
+2022E,2022/2023,Genap,3,SI401,Rekayasa Sistem Informasi,Sistem Informasi,81,6,7.4074
+2022E,2022/2023,Genap,4,SI403,Integrasi Aplikasi,Sistem Informasi,81,5,6.1728
+2022E,2022/2023,Genap,4,SI404,Data Warehouse,Sistem Informasi,81,5,6.1728
+2022E,2022/2023,Genap,5,BD403,Integrasi Platform,Bisnis Digital,67,4,5.9701
+2023G,2023/2024,Ganjil,1,BD501,Business Intelligence,Bisnis Digital,67,7,10.4478
+2023G,2023/2024,Ganjil,1,BD504,Fintech,Bisnis Digital,67,7,10.4478
+2023G,2023/2024,Ganjil,2,SI502,Data Mining,Sistem Informasi,81,8,9.8765
+2023G,2023/2024,Ganjil,3,TR502,Data Mining,Teknologi Rekayasa Komputer,65,5,7.6923
+2023G,2023/2024,Ganjil,4,SI503,Arsitektur Enterprise,Sistem Informasi,80,6,7.5000
+2023G,2023/2024,Ganjil,5,SI501,Business Intelligence,Sistem Informasi,81,6,7.4074
+2023E,2023/2024,Genap,1,SI604,Proyek SI,Sistem Informasi,81,9,11.1111
+2023E,2023/2024,Genap,2,BD402,ERP,Bisnis Digital,71,7,9.8592
+2023E,2023/2024,Genap,3,SI404,Data Warehouse,Sistem Informasi,85,8,9.4118
+2023E,2023/2024,Genap,4,BD601,Digital Marketing Analytics,Bisnis Digital,67,6,8.9552
+2023E,2023/2024,Genap,4,BD604,Proyek Bisnis Digital,Bisnis Digital,67,6,8.9552
+2023E,2023/2024,Genap,5,SI202,Basis Data,Sistem Informasi,90,8,8.8889
+2024G,2024/2025,Ganjil,1,SI703,Big Data Bisnis,Sistem Informasi,80,13,16.2500
+2024G,2024/2025,Ganjil,2,BD704,Sistem Pendukung Keputusan,Bisnis Digital,66,7,10.6061
+2024G,2024/2025,Ganjil,3,TR503,Jaringan Sensor,Teknologi Rekayasa Komputer,68,7,10.2941
+2024G,2024/2025,Ganjil,4,BD304,UX Bisnis,Bisnis Digital,75,7,9.3333
+2024G,2024/2025,Ganjil,5,SI704,Sistem Pendukung Keputusan,Sistem Informasi,81,7,8.6420
+2024E,2024/2025,Genap,1,TR601,Robotika,Teknologi Rekayasa Komputer,68,10,14.7059
+2024E,2024/2025,Genap,2,SI601,E-Business,Sistem Informasi,85,12,14.1176
+2024E,2024/2025,Genap,3,IF803,Forensik Digital,Informatika,85,11,12.9412
+2024E,2024/2025,Genap,4,SI801,Manajemen Data,Sistem Informasi,81,10,12.3457
+2024E,2024/2025,Genap,5,BD801,Manajemen Data,Bisnis Digital,67,8,11.9403
+2024E,2024/2025,Genap,5,BD803,Strategi Transformasi Digital,Bisnis Digital,67,8,11.9403

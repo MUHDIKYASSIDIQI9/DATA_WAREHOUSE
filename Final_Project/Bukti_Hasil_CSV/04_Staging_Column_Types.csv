@@ -1,0 +1,54 @@
+table_name,ordinal_position,column_name,data_type
+v_krs_clean,1,krs_id,text
+v_krs_clean,2,nim,text
+v_krs_clean,3,kode_mk,text
+v_krs_clean,4,semester_id,text
+v_krs_clean,5,kelas,text
+v_krs_clean,6,status_krs,text
+v_krs_clean,7,tanggal_ambil,date
+v_krs_clean,8,sumber_sistem,text
+v_krs_normalized,1,krs_id,text
+v_krs_normalized,2,nim,text
+v_krs_normalized,3,kode_mk,text
+v_krs_normalized,4,semester_id,text
+v_krs_normalized,5,kelas,text
+v_krs_normalized,6,status_krs,text
+v_krs_normalized,7,tanggal_ambil,date
+v_krs_normalized,8,sumber_sistem,text
+v_mahasiswa_clean,1,nim,text
+v_mahasiswa_clean,2,nama_mahasiswa,text
+v_mahasiswa_clean,3,jenis_kelamin,text
+v_mahasiswa_clean,4,angkatan,integer
+v_mahasiswa_clean,5,kota_asal,text
+v_mahasiswa_clean,6,kode_program_studi,text
+v_mahasiswa_clean,7,program_studi,text
+v_mahasiswa_clean,8,fakultas,character varying
+v_mahasiswa_clean,9,status_mahasiswa,text
+v_mahasiswa_clean,10,tanggal_masuk,date
+v_mahasiswa_clean,11,dq_missing_kota,boolean
+v_mahasiswa_dedup,1,nim,character varying
+v_mahasiswa_dedup,2,nama,character varying
+v_mahasiswa_dedup,3,jk_raw,character varying
+v_mahasiswa_dedup,4,tanggal_lahir_raw,character varying
+v_mahasiswa_dedup,5,kota_asal_raw,character varying
+v_mahasiswa_dedup,6,kode_prodi_raw,character varying
+v_mahasiswa_dedup,7,prodi_raw,character varying
+v_mahasiswa_dedup,8,angkatan,integer
+v_mahasiswa_dedup,9,tanggal_masuk_raw,character varying
+v_mahasiswa_dedup,10,status_raw,character varying
+v_mahasiswa_dedup,11,email_kampus,character varying
+v_mahasiswa_dedup,12,rn,bigint
+v_nilai_clean,1,nilai_id,text
+v_nilai_clean,2,nim,text
+v_nilai_clean,3,kode_mk,text
+v_nilai_clean,4,semester_id,text
+v_nilai_clean,5,nilai_num,numeric
+v_nilai_clean,6,nilai_huruf_raw,text
+v_nilai_clean,7,status_lulus_raw,text
+v_nilai_clean,8,tanggal_input,date
+v_nilai_clean,9,dq_score_status,text
+v_nilai_clean,10,nilai_huruf_canonical,text
+v_nilai_clean,11,is_lulus,integer
+v_nilai_clean,12,is_gagal,integer
+v_nilai_clean,13,grade_record_count,integer
+v_nilai_clean,14,dq_letter_mismatch,boolean
