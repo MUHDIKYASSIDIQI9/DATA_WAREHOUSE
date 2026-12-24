@@ -1,0 +1,11 @@
+﻿table_schema,table_name
+src,aktivitas_lms
+src,dosen
+src,kelulusan
+src,krs
+src,mahasiswa
+src,mata_kuliah
+src,nilai
+src,pembayaran
+src,program_studi
+src,semester

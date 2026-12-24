@@ -1,0 +1,12 @@
+﻿ordinal_position,column_name,data_type
+1,nim,text
+2,nama,text
+3,jk_raw,text
+4,tanggal_lahir_raw,text
+5,kota_asal_raw,text
+6,kode_prodi_raw,text
+7,prodi_raw,text
+8,angkatan,text
+9,tanggal_masuk_raw,text
+10,status_raw,text
+11,email_kampus,text
